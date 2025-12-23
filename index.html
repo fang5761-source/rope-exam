@@ -287,7 +287,7 @@ const app = {
     },
     copyResultToClipboard: function() {
         const name = document.getElementById('player-name').value || "神秘學員"; const score = Math.round(this.quizScore); const time = document.getElementById('final-time').textContent; const total = this.quizTotalQuestions; const correct = this.quizCorrectCount; const mode = this.currentModeName || "練習模式"; const passStatus = score >= 80 ? "✅ PASS" : "⚠️ FAIL";
-        const text = `🧗 *繩索裝備挑戰賽* 🧗\n\n👤 選手：${name}\n💯 分數：${score}分 (${passStatus})\n📊 答對：${correct}/${total} 題\n⏱️ 耗時：${time}\n🔥 難度：${mode}`;
+        const text = `🧗 *繩索裝備認證挑戰賽* 🧗\n\n👤 選手：${name}\n💯 分數：${score}分 (${passStatus})\n📊 答對：${correct}/${total} 題\n⏱️ 耗時：${time}\n🔥 難度：${mode}`;
         
         // Visual Feedback Logic
         const btn = document.getElementById('btn-copy-result');
